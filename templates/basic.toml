@@ -1,0 +1,23 @@
+seed = 42
+
+[ haystack ]
+source = "narrative"
+
+[ needles ]
+complexity = "simple"
+retrieval_question = "What is the answer?"
+
+[ test ]
+type = "position_sweep"
+tokenizer = "cl100k_base"
+
+[test.positions]
+preset = "standard"
+
+[test.context_lengths]
+base_length = 8192
+
+[ output ]
+directory = "./output"
+formats = ["jsonl"]
+include_metadata = true

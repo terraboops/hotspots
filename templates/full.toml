@@ -1,0 +1,28 @@
+seed = 42
+
+[ haystack ]
+source = "narrative"
+
+[ needles ]
+complexity = "simple"
+retrieval_question = "What is the answer?"
+
+[ needles.simple ]
+template = "The secret code is {VALUE}."
+value_type = "alphanumeric"
+value_length = 8
+
+[ test ]
+type = "position_sweep"
+tokenizer = "cl100k_base"
+
+[test.positions]
+preset = "edge_focused"
+
+[test.context_lengths]
+base_length = 8192
+
+[ output ]
+directory = "./output"
+formats = ["jsonl", "openai", "anthropic"]
+include_metadata = true
