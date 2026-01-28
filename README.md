@@ -2,10 +2,9 @@
 
 **Attention Sink Harness** is a comprehensive tool for evaluating and benchmarking large language models' attention mechanisms and information retrieval capabilities. It enables researchers and engineers to systematically test how well LLMs can locate and retrieve information from context, especially when that information is strategically positioned or hidden in complex text structures.
 
-[![GitHub](https://img.shields.io/github/license/anomalyco/attention-sink-harness)](https://github.com/anomalyco/attention-sink-harness/blob/master/LICENSE)
-[![GitHub Stars](https://img.shields.io/github/stars/anomalyco/attention-sink-harness)](https://github.com/anomalyco/attention-sink-harness/stargazers)
-[![Rust](https://img.shields.io/badge/Rust-1.93-blue)](https://doc.rust-lang.org/stable/book/)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/anomalyco/attention-sink-harness/main.yml)](https://github.com/anomalyco/attention-sink-harness/actions)
+[![GitHub](https://img.shields.io/github/license/terraboops/attention-sink-harness)](https://github.com/terraboops/attention-sink-harness/blob/master/LICENSE)
+[![GitHub Stars](https://img.shields.io/github/stars/terraboops/attention-sink-harness)](https://github.com/terraboops/attention-sink-harness/stargazers)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/terraboops/attention-sink-harness/main.yml)](https://github.com/terraboops/attention-sink-harness/actions)
 
 ## 🌟 Features
 
@@ -26,7 +25,7 @@ cargo install attention-sink-harness
 
 Or build from source:
 ```bash
-git clone https://github.com/anomalyco/attention-sink-harness.git
+git clone https://github.com/terraboops/attention-sink-harness.git
 cd attention-sink-harness
 cargo build --release
 ```
